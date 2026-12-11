@@ -1,5 +1,5 @@
 public import IETF
 
 extension IETF {
-    public enum BCP {}
+    @frozen public enum BCP {}
 }
