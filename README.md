@@ -4,6 +4,13 @@ Root namespace for IETF Best Current Practice documents (IETF.BCP).
 
 Class: standard.
 
+Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence), from €1,000 a year.
+
+## Install
+
+- `.package(url: "https://github.com/rule-codes/ietf-bcp", branch: "main")`
+- `.product(name: "IETF BCP", package: "ietf-bcp")`
+
 ## Products
 
 - `IETF BCP` (library)
